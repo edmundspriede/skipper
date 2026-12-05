@@ -1,7 +1,7 @@
 How it works
 
 
-put this plugin into mu_pluigns directory
+put this plugin into mu_plugins directory
 
 
 WordPress reads the `active_plugins` option during wp-settings.php and
